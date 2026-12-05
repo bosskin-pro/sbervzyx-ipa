@@ -11,7 +11,17 @@
 <key>kind</key><string>software-package</string>
 <key>url</key><string>https://github.com/bosskin-pro/sbervzyx-ipa/releases/download/v1.0.1/SberVzykh.1.0.1.ipa</string>
 </dict>
-</array>
+                <dict>
+                    <key>kind</key><string>display-image</string>
+                    <key>needs-shine</key><false/>
+                    <key>url</key><string>https://bosskin.ru/app-icons/sbervzyx-watch.png</string>
+                </dict>
+                <dict>
+                    <key>kind</key><string>full-size-image</string>
+                    <key>needs-shine</key><false/>
+                    <key>url</key><string>https://bosskin.ru/app-icons/sbervzyx-watch.png</string>
+                </dict>
+            </array>
 <key>metadata</key>
 <dict>
 <key>bundle-identifier</key><string>com.alex.petnear</string>
